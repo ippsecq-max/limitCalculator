@@ -4,7 +4,6 @@ import net.objecthunter.exp4j.ExpressionBuilder;
 
 public class LimitCalculator {
 
-    // Вычисляем значение функции в конкретной точке
     public static double calculateFunction(String function, double x) {
 
         Expression expression = new ExpressionBuilder(function)
