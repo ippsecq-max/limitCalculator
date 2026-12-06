@@ -82,6 +82,8 @@ public class Main {
                     throw new NumberFormatException();
                 }
 
+
+
                 // Проверяем первую функцию
                 if (!function1.isEmpty()) {
                     new ExpressionBuilder(function1)
